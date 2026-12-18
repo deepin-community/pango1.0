@@ -1,3 +1,12 @@
+pango1.0 (1.56.0-3deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-147322 (medium) - Fix out-of-bounds access in
+    break attribute handlers   Upstream:
+    https://gitlab.gnome.org/GNOME/pango/-
+    /commit/25f693e31db033e7db3dc98206af016dfbafd383
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 18 Dec 2026 09:02:48 +0800
+
 pango1.0 (1.56.0-3deepin1) unstable; urgency=medium
 
   * Skip valid-20.layout test.
