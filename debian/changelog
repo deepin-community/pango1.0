@@ -1,13 +1,11 @@
 pango1.0 (1.56.0-3deepin2) unstable; urgency=medium
 
   * fix(cve): CVE-2026-147322 (medium) - Fix out-of-bounds access in
-    break attribute handlers   Upstream:
-    https://gitlab.gnome.org/GNOME/pango/-
-    /commit/25f693e31db033e7db3dc98206af016dfbafd383
+    break attribute handlers.
+    Upstream: https://gitlab.gnome.org/GNOME/pango/-/commit/25f693e31db033e7db3dc98206af016dfbafd383
   * fix(cve): CVE-2026-147323 (medium) - Fix buffer overflow in
-    pango_analysis_collect_features   Upstream:
-    https://gitlab.gnome.org/GNOME/pango/-
-    /commit/8aa2f8e92142841049f2b6a25f583674db119719
+    pango_analysis_collect_features.
+    Upstream: https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8e92142841049f2b6a25f583674db119719
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 18 Dec 2026 09:02:48 +0800
 
